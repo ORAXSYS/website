@@ -2,13 +2,18 @@
   "schema_version": 1,
   "source": {
     "repository": "gilshl/orqaxis-website",
-    "commit": "a71bbd7dd39f59a4eb48c518695601980664ce3b",
-    "tree": "9bb39901a8fb55d96208895c955f83c0388392eb"
+    "commit": "a7c0929bd10e24a831418f530691cc5af26427c6",
+    "tree": "217e9336c61ffebb5fe500834622c13d252c3999"
   },
   "target_repository": "ORAXSYS/website",
-  "prepared_on": "2026-10-22",
+  "prepared_on": "2026-12-17",
   "promotion": "Manual reviewed snapshot; development pushes do not update production.",
   "copied_files": [
+    {
+      "path": "app.js",
+      "git_blob_sha1": "98eee08d078b68bfdbbf9669674b23e71ad2ad46",
+      "size_bytes": 10392
+    },
     {
       "path": "assets/favicon.png",
       "git_blob_sha1": "3c00fec4da0a95a8ede9ca6bdb74e781fbd82b42",
@@ -30,9 +35,14 @@
       "size_bytes": 99413
     },
     {
+      "path": "content.js",
+      "git_blob_sha1": "ebccf6b1b57c2928cbc3eb9e409b4d96aeb32d92",
+      "size_bytes": 23546
+    },
+    {
       "path": "css/style.css",
-      "git_blob_sha1": "f302d30ba682997be3c067044e7ecd55e9fc0c52",
-      "size_bytes": 1527
+      "git_blob_sha1": "3e14a1b461d5979823bf254a9a7e1fd813454c79",
+      "size_bytes": 7637
     },
     {
       "path": "diagrams/agentic-flow.svg",
@@ -56,8 +66,23 @@
     },
     {
       "path": "index.html",
-      "git_blob_sha1": "4deb4d832699bc849e19868db3f5248f3b2bc5e2",
-      "size_bytes": 2704
+      "git_blob_sha1": "97964779e7c0c319cb67e9b6ecc050b514fce45f",
+      "size_bytes": 1342
+    },
+    {
+      "path": "ORAXSYS-en.pdf",
+      "git_blob_sha1": "8e27d602179da8e2b5140101be833eb50e0868bf",
+      "size_bytes": 328382
+    },
+    {
+      "path": "ORAXSYS-he.pdf",
+      "git_blob_sha1": "2980ad124becca100b9b5d7e2b6ef1df73fd5516",
+      "size_bytes": 331614
+    },
+    {
+      "path": "presentation/index.html",
+      "git_blob_sha1": "79ab4db0a49e09cae73117e27717df38b026ea09",
+      "size_bytes": 1383
     }
   ],
   "replaced_source_files": [
