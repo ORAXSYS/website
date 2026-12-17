@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": {
     "repository": "gilshl/orqaxis-website",
-    "commit": "a7c0929bd10e24a831418f530691cc5af26427c6",
-    "tree": "217e9336c61ffebb5fe500834622c13d252c3999"
+    "commit": "e42b075a2521e54d1a59e3402d2a8a7d50e428c2",
+    "tree": "28d7887113f3f7ffe71d39e79b770d311d1dd264"
   },
   "target_repository": "ORAXSYS/website",
   "prepared_on": "2026-12-17",
@@ -11,13 +11,43 @@
   "copied_files": [
     {
       "path": "app.js",
-      "git_blob_sha1": "98eee08d078b68bfdbbf9669674b23e71ad2ad46",
-      "size_bytes": 10392
+      "git_blob_sha1": "6af8c5e145c43c9c2311252ac9ab951980627374",
+      "size_bytes": 12581
+    },
+    {
+      "path": "assets/center.png",
+      "git_blob_sha1": "eaccf030eb3d63b114a88741b293957e95f71a9d",
+      "size_bytes": 703154
+    },
+    {
+      "path": "assets/en.woff2",
+      "git_blob_sha1": "f3122c17df2a36e4971193cc53c1ed8dba44f22f",
+      "size_bytes": 24532
     },
     {
       "path": "assets/favicon.png",
       "git_blob_sha1": "3c00fec4da0a95a8ede9ca6bdb74e781fbd82b42",
       "size_bytes": 7461
+    },
+    {
+      "path": "assets/flow.png",
+      "git_blob_sha1": "bfa734c7dd76eff60411420801b47ec4c02cdc09",
+      "size_bytes": 135498
+    },
+    {
+      "path": "assets/he.woff2",
+      "git_blob_sha1": "2cec091affec9f8d4d3b68b0a6644e5499f6d877",
+      "size_bytes": 12036
+    },
+    {
+      "path": "assets/health.png",
+      "git_blob_sha1": "5ed9f253e02b428d8c590cf2045b0be55a1beed9",
+      "size_bytes": 188346
+    },
+    {
+      "path": "assets/heebo-LICENSE",
+      "git_blob_sha1": "31a18a83acc9a1aefc12834b2c7ecb8f9ce91581",
+      "size_bytes": 4379
     },
     {
       "path": "assets/logo/oraxsys-dark.png",
@@ -28,6 +58,11 @@
       "path": "assets/logo/oraxsys-light.png",
       "git_blob_sha1": "1366ad926dd9110de0559b85b60532c30f099173",
       "size_bytes": 8555
+    },
+    {
+      "path": "assets/manrope-LICENSE",
+      "git_blob_sha1": "b909a00f886f2a6137055a8866559f3739cbf7f3",
+      "size_bytes": 4386
     },
     {
       "path": "assets/social/oraxsys-social-preview.png",
@@ -41,8 +76,8 @@
     },
     {
       "path": "css/style.css",
-      "git_blob_sha1": "3e14a1b461d5979823bf254a9a7e1fd813454c79",
-      "size_bytes": 7637
+      "git_blob_sha1": "ec03e81b34b514ed62f47403643efcd7c757eb35",
+      "size_bytes": 12071
     },
     {
       "path": "diagrams/agentic-flow.svg",
@@ -71,13 +106,13 @@
     },
     {
       "path": "ORAXSYS-en.pdf",
-      "git_blob_sha1": "8e27d602179da8e2b5140101be833eb50e0868bf",
-      "size_bytes": 328382
+      "git_blob_sha1": "37cff52809b5326a42ae58e65b1ea9f2770be767",
+      "size_bytes": 1259142
     },
     {
       "path": "ORAXSYS-he.pdf",
-      "git_blob_sha1": "2980ad124becca100b9b5d7e2b6ef1df73fd5516",
-      "size_bytes": 331614
+      "git_blob_sha1": "242caef1927f8bac8c6e32080021c5d2358a3ce2",
+      "size_bytes": 1230907
     },
     {
       "path": "presentation/index.html",
